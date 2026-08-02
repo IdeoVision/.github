@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ideovision
+# IdeoVision
 
 ### Building software that shapes tomorrow.
 
