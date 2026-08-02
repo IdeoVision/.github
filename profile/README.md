@@ -99,10 +99,7 @@ Every project should improve people's lives through better usability, performanc
 
 | Project | Description |
 |----------|-------------|
-| SafeNet | Cross-platform network diagnostics and monitoring |
-| Orion | AI ecosystem |
-| NovaSearch | Modern search experience |
-| Vision OS | Next-generation operating system research |
+| Minutae | AI-powered platform for automatic meeting transcription, summarization, action items and collaborative note management. |
 
 ---
 
